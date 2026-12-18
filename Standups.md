@@ -4,4 +4,6 @@
 
 [Home](https://github.com/breierron/kriyastack-trivia/wiki/Home) · [Ceremonies](https://github.com/breierron/kriyastack-trivia/wiki/Ceremonies)
 
-No standup summaries have been published in this Wiki yet. This index does not change the existing standup workflow or its [Kriya Stack Wiki destination](https://github.com/breierron/kriyastack/wiki/Standups).
+## Entries
+
+- [2026-12-18 16:01:03 UTC](https://github.com/breierron/kriyastack-trivia/wiki/Standup-2026-12-18-160103-UTC)
