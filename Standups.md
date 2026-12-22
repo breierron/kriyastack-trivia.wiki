@@ -6,4 +6,5 @@
 
 ## Entries
 
+- [2026-12-22 17:31:37 UTC](https://github.com/breierron/kriyastack-trivia/wiki/Standup-2026-12-22-173137-UTC)
 - [2026-12-18 16:01:03 UTC](https://github.com/breierron/kriyastack-trivia/wiki/Standup-2026-12-18-160103-UTC)
